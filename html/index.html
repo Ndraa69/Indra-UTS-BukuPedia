@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - BukuPedia</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../java/script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>BukuPedia</h1>
+        <nav>
+            <a href="index.html" class="active">Beranda</a>
+            <a href="list.html">Daftar Buku</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Selamat Datang!</h2>
+        <p>Temukan buku favoritmu di sini.</p>
+
+        <form class="filter-box" id="searchFormHome">
+            <input type="text" id="searchInput" placeholder="Cari semua buku..." />
+            <button type="submit" class="btn-small">Cari</button>
+        </form>
+
+        <section class="rekomendasi">
+            <h3>Rekomendasi Buku</h3>
+            <div class="rekom-grid" id="rekomContainer">
+
+                <div class="rekom-card" data-kategori="Edukasi">
+                    <img src="../images/Sehat-cover.png" alt="Sehat Setengah Hati" />
+                    <h3>Sehat Setengah Hati</h3>
+                    <p>Interpretasi paradoks dari teori health belief model</p>
+                    <a href="detail.html?buku=html" class="btn-small">Lihat Buku</a>
+                </div>
+
+                <div class="rekom-card" data-kategori="Improvement">
+                    <img src="../foto/Perubahan Kecil Memberikan Hasil Luar Biasa.avif" alt="Improvement">
+                    <h3>Perubahan Kecil Memberikan Hasil Luar Biasa</h3>
+                    <p>Buku tentang self-improvement dan habit.</p>
+                    <a href= "detail.html?buku=perubahan" class="btn-small">Lihat Buku</a>
+                </div>
+
+                <div class="rekom-card" data-kategori="Light Novel">
+                    <img src="../foto/cover cote.webp" alt="Light Novel">
+                    <h3>Classroom of the Elite</h3>
+                    <p>Light Novel Sekolah karya Tomose Shunsaku....</p>
+                    <a href="detail.html?buku=classroomoftheelite" class="btn-small">Lihat Buku</a>
+                </div>
+
+                <div class="rekom-card" data-kategori="Komik">
+                    <img src="../foto/EriKomik/img5.jpg" alt="Goodbye, Eri">
+                    <h3>Goodbye, Eri</h3>
+                    <p>Manga one-shot karya Tatsuki Fujimoto...</p>
+                    <a href="detail.html?buku=goodbyeeri" class="btn-small">Lihat Buku</a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 BukuPedia | Proyek UTS</p>
+    </footer>
+</body>
+
+</html>

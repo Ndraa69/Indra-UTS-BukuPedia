@@ -1,0 +1,162 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #e0e7ef, #c9d6df);
+    color: #333;
+    margin: 0;
+}
+
+header {
+    background: #30475e;
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.5em;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+nav a.active {
+    border-bottom: 2px solid #f2a365;
+}
+
+main {
+    padding: 2px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.rekomendasi {
+    margin-top: 40px;
+}
+
+.rekom-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.rekom-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.2s ease;
+}
+
+.rekom-card:hover {
+    transform: translateY(-5px);
+}
+
+.rekom-card img {
+    width: 100%;
+    max-height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.rekom-card h3 {
+    margin: 10px 0 5px 0;
+    color: #30475e;
+}
+
+.rekom-card p {
+    font-size: 0.9em;
+    color: #555;
+    min-height: 45px;
+}
+
+.rekom-card .btn-small {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+th,
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    text-align: left;
+}
+
+tr:hover {
+    background: #e8f0fe;
+}
+
+.btn,
+.btn-small {
+    background: #007bff;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.btn-small {
+    padding: 5px 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #30475e;
+    color: white;
+    margin-top: 40px;
+}
+
+.landing {
+    text-align: center;
+    margin-top: 80px;
+}
+
+.filter-box {
+    display: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.isi-buku {
+    text-align: center;
+}
+
+.isi-buku .comic-reader {
+    max-width: 800px; 
+    margin: 0 auto;
+    text-align: left; 
+}
+
+.isi-buku .comic-reader img {
+    width: 100%;  
+    display: block;
+    margin-bottom: 0;
+    padding: 0;
+}
+
+.isi-buku {
+    width: 100%;
+}
+
+.isi-buku .comic-reader {
+    max-width: 800px;  
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.isi-buku .comic-reader img {
+    width: 100%;     
+    display: block;  
+}

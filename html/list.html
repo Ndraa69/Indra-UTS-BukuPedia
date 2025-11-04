@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daftar Buku - BukuPedia</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../java/script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>BukuPedia</h1>
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="list.html" class="active">Daftar Buku</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Daftar Buku (Terbaru)</h2>
+
+        <div class="filter-box">
+            <input type="text" id="searchInput" placeholder="Cari buku..." />
+            <select id="filterKategori">
+                <option value="semua">Semua Kategori</option>
+                <option value="Edukasi">Edukasi</option>
+                <option value="Teknologi">Teknologi</option>
+                <option value="Komik">Komik</option>
+                <option value="Light Novel">Light Novel</option>
+                <option value="Improvement">Improvement</option>
+            </select>
+        </div>
+
+        <table id="bookTable">
+            <thead>
+                <tr>
+                    <th>Judul</th>
+                    <th>Kategori</th>
+                    <th>Deskripsi</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr data-kategori="Improvement">
+                    <td>Perubahan Kecil Memberikan Hasil Luar Biasa</td>
+                    <td>Improvement</td>
+                    <td>Buku tentang self-improvement dan habit.</td> 
+                    <td><a href="detail.html?buku=perubahan" class="btn-small">Lihat</a></td> </tr>
+                <tr data-kategori="Komik">
+                    <td>Solo Leveling</td>
+                    <td>Komik</td>
+                    <td>Manhwa Populer tentang Hunter terlemah.</td>
+                    <td><a href="detail.html?buku=sololeveling" class="btn-small">Lihat</a></td>
+                </tr>
+                <tr data-kategori="Light Novel">
+                    <td>Classroom of the Elite</td>
+                    <td>Light Novel</td>
+                    <td>Light Novel Sekolah karya Tomose Shunsaku...</td>
+                    <td><a href="detail.html?buku=classroomoftheelite" class="btn-small">Lihat</a></td>
+                </tr>
+                <tr data-kategori="Komik">
+                    <td>Goodbye, Eri</td>
+                    <td>Komik</td>
+                    <td>Manga one-shot karya Tatsuki Fujimoto.</td>
+                    <td><a href="detail.html?buku=goodbyeeri" class="btn-small">Lihat</a></td>
+                </tr>
+                <tr data-kategori="Teknologi">
+                    <td>CSS Layout</td>
+                    <td>Teknologi</td>
+                    <td>Mengenal layouting dan desain halaman web.</td>
+                    <td><a href="detail.html?buku=csslayout" class="btn-small">Lihat</a></td>
+                </tr>
+                <tr data-kategori="Teknologi">
+                    <td>CSS Dasar</td>
+                    <td>Teknologi</td>
+                    <td>Belajar dasar-dasar pemrograman CSS.</td>
+                    <td><a href="detail.html?buku=cssdasar" class="btn-small">Lihat</a></td>
+                </tr>
+                <tr data-kategori="Edukasi">
+                    <td>Sehat Setengah Hati</td>
+                    <td>Edukasi</td>
+                    <td>Interpretasi paradoks dari teori health belief model</td>
+                    <td><a href="detail.html?buku=html" class="btn-small">Lihat</a></td>
+                </tr>
+            </tbody>
+        </table>
+
+    </main>
+
+    <footer>
+        <p>© 2025 BukuPedia | Proyek UTS</p>
+    </footer>
+</body>
+
+</html>
